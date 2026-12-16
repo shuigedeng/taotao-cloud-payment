@@ -9,7 +9,6 @@ dependencies {
     api "io.swagger.core.v3:swagger-annotations"
     api "io.swagger.core.v3:swagger-models"
 
-
     api "org.jspecify:jspecify"
 
     //https://search.maven.org/artifact/com.google.protobuf/protobuf-java
